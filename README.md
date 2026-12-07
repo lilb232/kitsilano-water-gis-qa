@@ -1,6 +1,7 @@
 # Kitsilano Water Utility GIS QA
 
 ## Project Overview
+![Kitsilano Water Utility GIS QA](Kitsilano_Water_QA_Final_Map.png)
 
 This project evaluates the quality of water utility GIS data for the Kitsilano area of Vancouver.
 
@@ -112,6 +113,22 @@ The project includes:
 - ArcGIS Pro QA Script Tool
 - Final QA map in PDF and PNG format
 - Supporting QA screenshots
+
+
+## Screenshots
+
+### Automated QA Summary
+![Automated QA Summary](Screenshots/qa_automated_summary.png)
+
+### Hydrant Spacing Review
+![Hydrant Spacing Review](Screenshots/hydrant_spacing_review.png)
+
+### Control Valve Connectivity Review
+![Control Valve Connectivity Review](Screenshots/control_valve_connectivity_review.png)
+
+### ArcGIS Pro QA Script Tool
+![QA Script Tool](Screenshots/water_qa_script_tool.png)
+
 
 ## Limitations
 
