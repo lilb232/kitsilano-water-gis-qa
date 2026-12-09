@@ -138,6 +138,8 @@ Missing dates, network association issues, hydrant spacing candidates, and conne
 
 No uncertain values were invented or automatically corrected.
 
+#### Note: The final file geodatabase is not included in this repository. The repository focuses on the QA workflow, ArcPy automation, documentation, maps, and review examples.
+
 ## Software
 
 - ArcGIS Pro
